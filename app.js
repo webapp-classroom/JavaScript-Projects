@@ -10,7 +10,7 @@ function showDateAndTime() {
         currentDate.toLocaleDateString();
     
     currentTimeElement.innerHTML =
-        currentDate.toLocaleTimeString();
+        currentDate.toLocaleTimeString();mn
 }
 showDateAndTime();
 
